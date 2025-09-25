@@ -1,0 +1,191 @@
+{
+  "categories": [
+    {
+      "id": "tables",
+      "name": "Tables",
+      "products": [
+        {
+          "id": "coral_desk",
+          "name": "Coral Desk",
+          "handle": "coral-desk",
+          "price": 0,
+          "description": "Modern study desk with compact design, suitable for home offices and workspaces. Strong and stylish finish.",
+          "specs": {
+            "dimensions": {
+              "width": 120,
+              "depth": 60,
+              "height": 75
+            },
+            "weight": "30 kg",
+            "materials": "Wood panel, metal frame"
+          },
+          "colors": [
+            {
+              "name": "Wood Finish",
+              "hex": "#D2B48C"
+            }
+          ],
+          "features": [
+            "Compact modern design",
+            "Durable build",
+            "Easy assembly"
+          ],
+          "modelPath": "assets/ar_models/models/Coral-Desk.glb",
+          "images": [
+            "assets/ar_models/thumbnails/Coral-Desk.webp"
+          ],
+          "category": "Tables"
+        }
+      ]
+    },
+    {
+      "id": "sofas",
+      "name": "Sofas",
+      "products": [
+        {
+          "id": "hamilton_sofa_bed",
+          "name": "Hamilton Sofa Bed Right Chaise Sofa",
+          "handle": "hamilton-sofa-bed-right-chaise-sofa",
+          "price": 0,
+          "description": "L-shape sofa with pull-out bed and spacious chaise lounge.",
+          "specs": {
+            "dimensions": {
+              "width": 218,
+              "depth": 135,
+              "height": 72
+            },
+            "weight": "80 kg",
+            "materials": "Fabric upholstery, wood frame, high-density foam"
+          },
+          "colors": [
+            {
+              "name": "Grey",
+              "hex": "#808080"
+            },
+            {
+              "name": "Beige",
+              "hex": "#F5F5DC"
+            }
+          ],
+          "features": [
+            "Convertible into bed",
+            "Chaise extension for lounging",
+            "Sturdy wood frame"
+          ],
+          "modelPath": "assets/ar_models/models/Hamilton-Sofa-Bed.glb",
+          "images": [
+            "assets/ar_models/thumbnails/Hamilton-Sofa-Bed.webp"
+          ],
+          "category": "Sofas"
+        }
+      ]
+    },
+    {
+      "id": "cabinets",
+      "name": "Cabinets",
+      "products": [
+        {
+          "id": "reese_display_cabinet",
+          "name": "Reese High Display Cabinet with Wheel",
+          "handle": "reese-high-display-cabinet-with-wheel",
+          "price": 0,
+          "description": "Tempered glass cabinet with 4 shelves and wheels for mobility.",
+          "specs": {
+            "dimensions": {
+              "width": 80,
+              "depth": 40,
+              "height": 166
+            },
+            "weight": "61.6 kg",
+            "materials": "Tempered glass, particle board, iron frame"
+          },
+          "colors": [
+            {
+              "name": "Clear Glass",
+              "hex": "#EAEAEA"
+            }
+          ],
+          "features": [
+            "360° view display",
+            "Tempered glass shelves",
+            "Wheels for easy mobility"
+          ],
+          "modelPath": "assets/ar_models/models/Reese-Display-Cabinet.glb",
+          "images": [
+            "assets/ar_models/thumbnails/Reese-Display-Cabinet.webp"
+          ],
+          "category": "Cabinets"
+        },
+        {
+          "id": "tripp_display_cabinet",
+          "name": "Tripp High Display Cabinet",
+          "handle": "tripp-high-display-cabinet",
+          "price": 0,
+          "description": "Slim glass cabinet with 4 shelves. Perfect for compact areas while displaying items stylishly.",
+          "specs": {
+            "dimensions": {
+              "width": 42.5,
+              "depth": 36.5,
+              "height": 162
+            },
+            "weight": "39.8 kg",
+            "materials": "Tempered glass, particle board, iron frame"
+          },
+          "colors": [
+            {
+              "name": "Clear Glass",
+              "hex": "#EAEAEA"
+            }
+          ],
+          "features": [
+            "Compact slim design",
+            "4 glass shelves",
+            "Durable steel frame"
+          ],
+          "modelPath": "assets/ar_models/models/Tripp-Display-Cabinet.glb",
+          "images": [
+            "assets/ar_models/thumbnails/Tripp-Display-Cabinet.webp"
+          ],
+          "category": "Cabinets"
+        }
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "Dining Sets",
+      "products": [
+        {
+          "id": "bradmor_dining_set",
+          "name": "Bradmor 4 Seater Dining Set",
+          "handle": "bradmor-4-seater-dining-set",
+          "price": 0,
+          "description": "Elegant 4 seater dining set with sturdy wooden table and upholstered chairs.",
+          "specs": {
+            "dimensions": {
+              "width": 120,
+              "depth": 75,
+              "height": 75
+            },
+            "weight": "40 kg",
+            "materials": "Solid wood table, upholstered chairs"
+          },
+          "colors": [
+            {
+              "name": "Wood Finish",
+              "hex": "#D2B48C"
+            }
+          ],
+          "features": [
+            "Comfortable seating for 4",
+            "Durable wood construction"
+          ],
+          "modelPath": "assets/ar_models/models/Bradmor-4-Seater-Dining-Set.glb",
+          "images": [
+            "assets/ar_models/thumbnails/Bradmor-4-Seater-Dining-Set.webp"
+          ],
+          "category": "Dining Sets"
+        }
+      ]
+    }
+  ]
+}

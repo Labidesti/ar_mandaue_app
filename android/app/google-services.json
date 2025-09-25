@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "934984186033",
+    "project_id": "ar_mandaue_app",
+    "storage_bucket": "ar_mandaue_app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934984186033:android:c50cf416f9aaf7a2c98a90",
+        "android_client_info": {
+          "package_name": "com.ar_mandaue_app.ar_mandaue_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcdYxiGdLQiRRYCj-8_r_kBmgTWXsd_Ns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934984186033:android:b5ad98057192a4b1c98a90",
+        "android_client_info": {
+          "package_name": "com.mandauefoam.ar.mandaue_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcdYxiGdLQiRRYCj-8_r_kBmgTWXsd_Ns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
